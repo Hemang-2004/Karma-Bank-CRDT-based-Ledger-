@@ -1,0 +1,24 @@
+{
+  "name": "karma-bank-node",
+  "version": "1.0.0",
+  "description": "Karma Bank distributed node — PN-Counter CRDT + Gossip Protocol",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "start:node1": "NODE_ID=0 PORT=3001 MONGO_URI=mongodb://localhost:27017/karmabank_node1 node server.js",
+    "start:node2": "NODE_ID=1 PORT=3002 MONGO_URI=mongodb://localhost:27018/karmabank_node2 node server.js",
+    "start:node3": "NODE_ID=2 PORT=3003 MONGO_URI=mongodb://localhost:27019/karmabank_node3 node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0",
+    "socket.io": "^4.6.1",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
